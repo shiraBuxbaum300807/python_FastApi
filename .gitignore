@@ -1,0 +1,30 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+venv/
+
+# PyCharm
+.idea/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Local databases
+*.sqlite3
+*.db
+
+# Tests and logs
+.pytest_cache/
+.coverage
+htmlcov/
+*.log
+
+# Build
+build/
+dist/
+*.egg-info/
